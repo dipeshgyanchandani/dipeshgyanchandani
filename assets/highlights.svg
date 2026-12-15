@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 196" width="1200" role="img" aria-label="Highlights: 6 TV platforms, Vega OS app launched solo in one quarter, 5 years experience, RAG agents in Python."><g transform="translate(0,0)">
+<rect x="0.5" y="0.5" width="281" height="195" rx="22" fill="#12141A" stroke="#23262F"/>
+<circle cx="30" cy="36" r="4" fill="#5EEAD4"/>
+<text x="44" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2" fill="#6B707B">PLATFORMS</text>
+<text x="26" y="106" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="50" font-weight="600" letter-spacing="-1.5" fill="#F4F3EF">6</text>
+<text x="26" y="142" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#A3A7B0">TV and console platforms</text>
+<text x="26" y="162" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#6B707B">shipped from one codebase</text>
+<rect x="26" y="178" width="230" height="2" rx="1" fill="#23262F"/>
+<rect x="26" y="178" width="0" height="2" rx="1" fill="#5EEAD4"><animate attributeName="width" from="0" to="230" dur="1.6s" begin="0.0s" fill="freeze"/></rect>
+</g><g transform="translate(306,0)">
+<rect x="0.5" y="0.5" width="281" height="195" rx="22" fill="#12141A" stroke="#23262F"/>
+<circle cx="30" cy="36" r="4" fill="#A78BFA"/>
+<text x="44" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2" fill="#6B707B">ZERO TO STORE</text>
+<text x="26" y="106" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="50" font-weight="600" letter-spacing="-1.5" fill="#F4F3EF">1 qtr</text>
+<text x="26" y="142" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#A3A7B0">Vega OS app built solo</text>
+<text x="26" y="162" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#6B707B">and launched on Appstore</text>
+<rect x="26" y="178" width="230" height="2" rx="1" fill="#23262F"/>
+<rect x="26" y="178" width="0" height="2" rx="1" fill="#A78BFA"><animate attributeName="width" from="0" to="230" dur="1.6s" begin="0.25s" fill="freeze"/></rect>
+</g><g transform="translate(612,0)">
+<rect x="0.5" y="0.5" width="281" height="195" rx="22" fill="#12141A" stroke="#23262F"/>
+<circle cx="30" cy="36" r="4" fill="#7DD3FC"/>
+<text x="44" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2" fill="#6B707B">EXPERIENCE</text>
+<text x="26" y="106" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="50" font-weight="600" letter-spacing="-1.5" fill="#F4F3EF">5 yrs</text>
+<text x="26" y="142" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#A3A7B0">Frontend, TV and backend</text>
+<text x="26" y="162" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#6B707B">React, TypeScript, Python, Java</text>
+<rect x="26" y="178" width="230" height="2" rx="1" fill="#23262F"/>
+<rect x="26" y="178" width="0" height="2" rx="1" fill="#7DD3FC"><animate attributeName="width" from="0" to="230" dur="1.6s" begin="0.5s" fill="freeze"/></rect>
+</g><g transform="translate(918,0)">
+<rect x="0.5" y="0.5" width="281" height="195" rx="22" fill="#12141A" stroke="#23262F"/>
+<circle cx="30" cy="36" r="4" fill="#FBBF24"/>
+<text x="44" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="2" fill="#6B707B">AGENTIC AI</text>
+<text x="26" y="106" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="50" font-weight="600" letter-spacing="-1.5" fill="#F4F3EF">RAG</text>
+<text x="26" y="142" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#A3A7B0">Agents built in Python</text>
+<text x="26" y="162" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#6B707B">with evals and guardrails</text>
+<rect x="26" y="178" width="230" height="2" rx="1" fill="#23262F"/>
+<rect x="26" y="178" width="0" height="2" rx="1" fill="#FBBF24"><animate attributeName="width" from="0" to="230" dur="1.6s" begin="0.75s" fill="freeze"/></rect>
+</g></svg>
